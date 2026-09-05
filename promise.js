@@ -1,0 +1,23 @@
+function GetData(dataId)
+{
+    return new promise((resolve,reject)=>{
+        setTimeout(()=>{
+            console.log("data",dataId);
+            resolve("successful");
+
+        },8000);
+    }) ;
+
+}
+let r=GetData(123);
+const GetPromise=()=>{
+    return new Promise((resolve, reject) => {
+        console.log("I am a promise");
+        resolve("successful")
+    })
+};
+let promise=GetPromise();
+promise.then(()=>{
+    console.log("promise is fulfilled");
+});
+promise.catch 
