@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Manage your books easily</p>
+    </header>
+
+    <main>
+
+        <section class="form-section">
+            <h2 id="formTitle">Add New Book</h2>
+
+            <input type="text" id="title" placeholder="Book Title">
+            <input type="text" id="author" placeholder="Author Name">
+            <input type="number" id="year" placeholder="Publication Year">
+
+            <button id="submitBtn" onclick="addBook()">Add Book</button>
+            <button id="cancelBtn" onclick="cancelEdit()" style="display:none;">
+                Cancel
+            </button>
+        </section>
+
+        <section>
+            <h2>📖 Available Books</h2>
+
+            <div id="bookList"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

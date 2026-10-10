@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.3"
+  },
+  "name": "wd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "api.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prachikarakoti123-commits/FSD-Cse-26-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/prachikarakoti123-commits/FSD-Cse-26-/issues"
+  },
+  "homepage": "https://github.com/prachikarakoti123-commits/FSD-Cse-26-#readme"
+}
